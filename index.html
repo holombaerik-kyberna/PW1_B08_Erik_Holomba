@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Název projektu – Úvod</title>
+    <title>Dark Souls – Úvod</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
     <header class="site-header">
         <div class="header-inner">
-            <a href="index.html" class="site-logo">Název projektu</a>
+            <a href="index.html" class="site-logo">Dark Souls</a>
             <nav aria-label="Hlavní navigace">
                 <ul class="nav-list">
                     <li><a href="index.html" aria-current="page">Úvod</a></li>
@@ -23,9 +23,10 @@
     </header>
 
     <main class="container page-stack">
-        <section id="uvod" class="card">
-            <h1>Hlavní nadpis webu</h1>
-            <p>Sem po výběru tématu doplníme úvodní představení webu.</p>
+        <section id="uvod" class="card hero-card">
+            <h1>Dark Souls</h1>
+            <p class="hero-subtitle">Svět popela, ohnišť a zapomenutých království.</p>
+            <p>Dark Souls je akční RPG vytvořené japonským studiem <strong>FromSoftware</strong> pod vedením režiséra Hidetaky Mijazakiho. Hra poprvé vyšla v roce 2011 a v roce 2018 se dočkala upravené verze <em>Dark Souls: Remastered</em>. Tento web nabízí přehledný úvod do světa Lordranu, základních herních mechanik, galerie lokací a srovnání klasických zbraní.</p>
             <div class="actions">
                 <a href="#prehled" class="btn">Přejít na přehled</a>
                 <a href="#clanek" class="btn btn-secondary">Přejít na článek</a>
@@ -35,23 +36,24 @@
 
         <section id="prehled" class="card">
             <h2>Co na webu najdete</h2>
-            <ul class="feature-list">
-                <li>Podrobný popis vybraného tématu a základní informace</li>
-                <li>Fotogalerii s minimálně devíti obrázky</li>
-                <li>Přehlednou tabulku pro rychlé srovnání</li>
-                <li>Kontaktní a zpětnovazební formulář</li>
+            <ul class="souls-list">
+                <li>Podrobný popis příběhového pozadí, světa Lordranu a hlavních herních mechanik.</li>
+                <li>Přehlednou galerii devíti obrazů ze světa temného fantasy.</li>
+                <li>Srovnávací tabulku šesti oblíbených zbraní se základním poškozením, hmotností a škálováním.</li>
+                <li>Formulář pro dotazy, hodnocení a doporučení oblíbené výbavy.</li>
             </ul>
         </section>
 
         <article id="clanek" class="card">
-            <h2>Ukázkový článek</h2>
-            <p>Toto je sémantický tag article, do kterého po výběru tématu doplníme hlavní obsahový text.</p>
+            <h2>Proč hráče stále přitahuje</h2>
+            <p>Hra si získala pověst neúprosné, ale férové výzvy. Nevede hráče za ruku pomocí dlouhých vysvětlivek ani výrazných ukazatelů na mapě. Místo toho vypráví příběh nepřímo skrze architekturu prostředí, popisy předmětů a krátké rozhovory s postavami, které cestovatel potkává. Každé vítězství nad těžkým bossem proto působí jako skutečný osobní úspěch.</p>
+            <p>Velkou sílu má také propojená mapa. Krátké zkratky, výtahy a nečekaně otevřené brány vrací hráče zpět k centrálnímu ohništi Firelink Shrine. Právě pocit objevování a napětí mezi postupem vpřed a rizikem ztráty nasbíraných duší vytváří atmosféru, která definovala celý podžánr soulslike.</p>
         </article>
     </main>
 
     <dialog id="info-modal" class="site-modal">
         <h2>O tomto webu</h2>
-        <p>Tento web vzniká jako pololetní projekt z předmětu PW1 pomocí čistého HTML a CSS.</p>
+        <p>Tento web vzniká jako pololetní projekt z předmětu PW1 pomocí čistého HTML a CSS bez použití externích CSS frameworků.</p>
         <form method="dialog">
             <button type="submit" class="btn">Zavřít</button>
         </form>
@@ -64,9 +66,9 @@
     </footer>
 
     <script>
-    const openBtn = document.getElementById("open-modal");
-    const modal = document.getElementById("info-modal");
-    openBtn.addEventListener("click", () => modal.showModal());
+            const openBtn = document.getElementById("open-modal");
+            const modal = document.getElementById("info-modal");
+            openBtn.addEventListener("click", () => modal.showModal());
     </script>
 </body>
 </html>

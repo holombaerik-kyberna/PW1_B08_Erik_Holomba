@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Souls – Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-logo">Dark Souls</a>
+            <nav aria-label="Hlavní navigace">
+                <ul class="nav-list">
+                    <li><a href="index.html">Úvod</a></li>
+                    <li><a href="info.html">O tématu</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="tabulka.html">Přehled</a></li>
+                    <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-stack">
+        <section class="card">
+            <h1>Kontakt a dotazník hráče</h1>
+            <p class="lead-text">Máte tip na oblíbený build, zbraň nebo vylepšení tohoto přehledu? Vyplňte krátký formulář níže. Jedná se o ukázkový kontaktní formulář pro pololetní projekt z předmětu PW1.</p>
+
+            <form action="kontakt.html" method="get" class="souls-form">
+                <div class="form-field">
+                    <label for="jmeno">Jméno nebo přezdívka</label>
+                    <input type="text" id="jmeno" name="jmeno" placeholder="Např. Solaire z Astora" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="hodiny">Odehrané hodiny v Dark Souls</label>
+                    <input type="number" id="hodiny" name="hodiny" min="0" max="5000" placeholder="Např. 60">
+                </div>
+
+                <div class="form-field">
+                    <label for="datum">Datum prvního spuštění</label>
+                    <input type="date" id="datum" name="datum">
+                </div>
+
+                <div class="form-field">
+                    <label for="trida">Oblíbená startovní třída</label>
+                    <select id="trida" name="trida">
+                        <option value="warrior">Warrior</option>
+                        <option value="knight">Knight</option>
+                        <option value="pyromancer">Pyromancer</option>
+                        <option value="wanderer">Wanderer</option>
+                        <option value="sorcerer">Sorcerer</option>
+                    </select>
+                </div>
+
+                <fieldset class="souls-fieldset">
+                    <legend>Preferovaný styl boje</legend>
+                    <div class="choice-group">
+                        <label class="choice-label" for="styl-str">
+                            <input type="radio" id="styl-str" name="styl" value="strength" checked>
+                            Síla (STR)
+                        </label>
+                        <label class="choice-label" for="styl-dex">
+                            <input type="radio" id="styl-dex" name="styl" value="dexterity">
+                            Obratnost (DEX)
+                        </label>
+                        <label class="choice-label" for="styl-mag">
+                            <input type="radio" id="styl-mag" name="styl" value="magic">
+                            Magie / Pyromancie
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="zprava">Zpráva nebo doporučení zbraně</label>
+                    <textarea id="zprava" name="zprava" rows="4" placeholder="Napište svou poznámku..." required></textarea>
+                </div>
+
+                <label class="choice-label" for="souhlas">
+                    <input type="checkbox" id="souhlas" name="souhlas" value="ano" required>
+                    Souhlasím se zpracováním tohoto ukázkového dotazníku.
+                </label>
+
+                <div class="actions">
+                    <button type="submit" class="btn">Odeslat formulář</button>
+                    <button type="reset" class="btn btn-secondary">Vymazat</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <a href="#top" class="back-to-top" aria-label="Zpět nahoru">↑</a>
+
+    <footer class="site-footer">
+        <p>Pololetní projekt – Erik Holomba</p>
+    </footer>
+</body>
+</html>
